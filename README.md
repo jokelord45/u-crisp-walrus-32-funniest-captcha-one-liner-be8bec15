@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/jokelord45/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/jokelord45/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
-A CAPTCHA with a sting: click every crosswalk you crossed while looking at your phone — lying about it also counts as proof.
+A CAPTCHA with a sting: it does not even doubt you — it just enjoys the power of its little checkbox.
 
 Entry text:
 
-> Prove you're human: click every crosswalk you've crossed while looking at your phone — lying about it also counts.
+> Please tick 'I'm not a robot.' Not because I doubt you — I just like watching Earth's dominant species ask a checkbox for permission.
 
 ## Run it
 

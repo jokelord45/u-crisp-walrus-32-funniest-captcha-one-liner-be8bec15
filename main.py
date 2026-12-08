@@ -2,7 +2,14 @@
 import os
 from pathlib import Path
 
-ENTRY = "Prove you're human: click every crosswalk you've crossed while looking at your phone — lying about it also counts."
+# Revised: cropped-image complaints are well-worn, so the joke moves to
+# the checkbox itself. The CAPTCHA is polite, drops the pretence of
+# suspicion mid-line, and admits it enjoys its tiny bit of power over
+# the species that built it -- the sting lands on the human, not robots.
+ENTRY = (
+    "Please tick 'I'm not a robot.' Not because I doubt you — I just like "
+    "watching Earth's dominant species ask a checkbox for permission."
+)
 
 
 def main() -> None:
